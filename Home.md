@@ -2,7 +2,7 @@ Welcome to the BiNGO wiki!
 
 ## Test Cases
 
-# File Output
+### File Output
 1. Follow Step 1-3 on the BiNGO Tutorial (http://www.psb.ugent.be/cbd/papers/BiNGO/Tutorial.html)
 
 2. Verify that the values match up with the output columns by comparing with the output dialog.
@@ -14,7 +14,7 @@ Welcome to the BiNGO wiki!
 
 These trigger the case in which a tab was missing.
 
-# Save Dialog
+### Save Dialog
 On Windows, Mac, Linux:
 
 1. Follow the BiNGO tutorial to the point of selecting a directory to save to.
